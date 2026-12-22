@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIGITIKA — Print Your Ideas, Create Your Identity.</title>
+  <meta name="description" content="Solusi printing, percetakan, graphic design, dan custom printing kreatif untuk berbagai kebutuhan personal maupun bisnis." />
+
+  <!-- Typography Modern: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <!-- Slot Logo Asli DIGITIKA -->
+      <a href="#home" class="brand" aria-label="DIGITIKA Home">
+        <img src="assets/logo-digitika.png" alt="Logo DIGITIKA" class="brand-logo" onerror="this.style.display='none'; document.getElementById('logo-placeholder').style.display='flex';" />
+        <span id="logo-placeholder" class="logo-placeholder">
+          <span class="logo-badge">LOGO</span>
+          <span class="brand-name">DIGITIKA</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact" class="btn-nav">Contact Us</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION WITH VIDEO -->
+  <section class="hero" id="home">
+    <div class="hero-media">
+      <!-- Ganti file ini dengan video proses printing asli -->
+      <video autoplay muted loop playsinline poster="assets/hero-poster.jpg" class="hero-video">
+        <source src="assets/hero-printing.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge">Print Your Ideas, Create Your Identity.</div>
+      <h1 class="hero-title">DIGITIKA</h1>
+      <p class="hero-subtitle">Turning Your Ideas Into Prints.</p>
+      <p class="hero-desc">
+        Solusi printing dan desain kreatif untuk berbagai kebutuhan personal maupun bisnis.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">Explore Our Products</a>
+        <a href="#services" class="btn btn-secondary">Our Services</a>
+        <a href="#contact" class="btn btn-outline-light">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Services</span>
+        <h2>Layanan Creative Printing Studio</h2>
+        <p>Dari konsep desain hingga hasil cetak akhir yang presisi, bersih, dan profesional.</p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card service-card">
+          <div class="icon-box">01</div>
+          <h3>Digital Printing</h3>
+          <p>Cetak dokumen, brosur, poster, dan materi promosi dengan warna tajam dan konsisten.</p>
+        </article>
+
+        <article class="card service-card">
+          <div class="icon-box">02</div>
+          <h3>Percetakan</h3>
+          <p>Kebutuhan cetak skala kecil maupun besar seperti undangan, kartu nama, buku, dan kemasan.</p>
+        </article>
+
+        <article class="card service-card">
+          <div class="icon-box">03</div>
+          <h3>Graphic Design</h3>
+          <p>Layanan desain visual modern untuk branding usaha, katalog, menu, dan media promosi.</p>
+        </article>
+
+        <article class="card service-card">
+          <div class="icon-box">04</div>
+          <h3>Custom Printing</h3>
+          <p>Pembuatan produk custom seperti stiker, merchandise, foto cetak, dan hadiah personal.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS CATALOG SECTION -->
+  <section class="section section-alt" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Products</span>
+        <h2>Katalog Produk Unggulan</h2>
+        <p>Pilihan produk cetak berkualitas tinggi untuk kebutuhan personal dan bisnis Anda.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card product-card">
+          <div class="product-img-slot">
+            <span>Foto Produk: Kartu Nama & Stationery</span>
+          </div>
+          <div class="card-body">
+            <h3>Kartu Nama & Stationery</h3>
+            <p>Cetak kartu nama, kop surat, dan amplop dengan finishing matte atau glossy.</p>
+            <a href="#contact" class="card-link">Pesan Sekarang &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-img-slot">
+            <span>Foto Produk: Brosur & Poster</span>
+          </div>
+          <div class="card-body">
+            <h3>Brosur, Flyer & Poster</h3>
+            <p>Media promosi tajam dengan berbagai pilihan ukuran dan ketebalan kertas.</p>
+            <a href="#contact" class="card-link">Pesan Sekarang &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-img-slot">
+            <span>Foto Produk: Stiker & Label Kemasan</span>
+          </div>
+          <div class="card-body">
+            <h3>Stiker & Label Kemasan</h3>
+            <p>Stiker vinyl, chromo, dan transparan potong presisi (kiss-cut / die-cut).</p>
+            <a href="#contact" class="card-link">Pesan Sekarang &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-img-slot">
+            <span>Foto Produk: Cetak Foto & Frame</span>
+          </div>
+          <div class="card-body">
+            <h3>Cetak Foto & Polaroid</h3>
+            <p>Pencetakan foto berkualitas studio untuk kenangan personal dan dekorasi ruang.</p>
+            <a href="#contact" class="card-link">Pesan Sekarang &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-img-slot">
+            <span>Foto Produk: Undangan & Buku</span>
+          </div>
+          <div class="card-body">
+            <h3>Undangan & Cetak Buku</h3>
+            <p>Desain elegan untuk undangan acara, company profile, modul, dan katalog.</p>
+            <a href="#contact" class="card-link">Pesan Sekarang &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card product-card">
+          <div class="product-img-slot">
+            <span>Foto Produk: Merchandise Custom</span>
+          </div>
+          <div class="card-body">
+            <h3>Custom Merchandise</h3>
+            <p>Produk custom eksklusif untuk identitas brand, event, maupun hadiah.</p>
+            <a href="#contact" class="card-link">Pesan Sekarang &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery</span>
+        <h2>Ruang Karya & Proses</h2>
+        <p>Cuplikan hasil cetak, detail finishing, dan proses produksi di studio DIGITIKA.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-wide">
+          <span>Foto Proses Mesin Printer / Studio</span>
+        </div>
+        <div class="gallery-item">
+          <span>Hasil Cetak Brosur</span>
+        </div>
+        <div class="gallery-item">
+          <span>Proses Desain Grafis</span>
+        </div>
+        <div class="gallery-item">
+          <span>Detail Stiker Custom</span>
+        </div>
+        <div class="gallery-item gallery-wide">
+          <span>Koleksi Produk Jadi DIGITIKA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <div class="contact-info">
+          <span class="section-tag">Contact Us</span>
+          <h2>Wujudkan Ide Cetak Anda Bersama DIGITIKA</h2>
+          <p>Konsultasikan kebutuhan printing, desain grafis, atau custom printing Anda bersama tim kami.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="https://wa.me/6280000000000" target="_blank" rel="noopener" class="btn btn-primary">Hubungi via WhatsApp</a>
+          <a href="mailto:halo@digitika.id" class="btn btn-secondary">Kirim Email</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">DIGITIKA</strong>
+        <p class="footer-tagline">Print Your Ideas, Create Your Identity.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 DIGITIKA. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Script Ringan untuk Menu HP -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
